@@ -1,0 +1,8 @@
+body {
+  margin: 0;
+}
+
+app-root {
+  --page-skeleton_sidebar_border-width: 2px;
+}
+

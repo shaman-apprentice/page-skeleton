@@ -1,0 +1,9 @@
+{
+  "name": "page-skeleton",
+  "version": "0.0.0",
+  "description": "NPM workspace for page-skeleton custom element lib",
+  "workspaces": [
+    "angular-demo",
+    "lib"
+  ]
+}

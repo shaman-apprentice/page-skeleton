@@ -1,0 +1,54 @@
+<page-skeleton
+  animated
+  [attr.sidebar-width-in-px]="sidebarWidth()"
+  [attr.sidebar-open]="isSidebarOpen() ? '' : null"
+  (sidebar-width-changed)="onSidebarWidthChanged($event)"
+>
+  <header
+    slot="header"
+    style="
+      height: 100%;
+      display: flex;
+      align-items: center;
+      background-color: rgb(2, 6, 23);
+      box-sizing: border-box;
+    "
+  >
+    <button style="margin-left: 8px;" (click)="isSidebarOpen.set(!isSidebarOpen())">Toggle sidebar</button>
+    <div style="color: whitesmoke; font-size: 24px; margin-left: 16px;">&#64;shaman-apprentice/page-skeleton</div>
+  </header>
+
+  <aside
+    slot="sidebar"
+    style="height: 100%; background-color: rgb(241, 243, 245); padding: 8px;"
+  >
+    Sidebar
+  </aside>
+  
+  <section slot="sidebar-border"
+    style="
+      display: flex;
+      align-items: center;
+      height: 100%;
+      background-color: black;
+    "
+  >
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="40px" height="40px"
+      viewBox="0 0 24 24"
+      fill="none"
+      style="transform: translateX(-50%);"
+      [style.overflow]="isSidebarOpen() ? 'visible' : 'hidden'"
+    >
+    <path d="M8 5V19M16 5V19" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </section>
+  
+  <main
+    slot="content"
+    style="height: 100%; background-color: rgb(248, 250, 252); padding: 8px;"
+  >
+    Content
+  </main>
+</page-skeleton>
