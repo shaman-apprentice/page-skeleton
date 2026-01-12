@@ -10,6 +10,8 @@ A custom element web component providing slots for header, sidebar and content. 
 npm install @shaman-apprentice/page-skeleton
 ```
 
+**Note:** Make sure your CSS reset sets `body { margin: 0; }` for the component to display correctly. Most modern CSS resets include this anyway.
+
 ## Usage
 
 ### With Angular
