@@ -35,6 +35,7 @@
     "prepublishOnly": "npm run generate:manifest"
   },
   "devDependencies": {
-    "@custom-elements-manifest/analyzer": "^0.11.0"
+    "@custom-elements-manifest/analyzer": "^0.11.0",
+    "@shaman-apprentice/release-parrot": "^1.1.0"
   }
 }
