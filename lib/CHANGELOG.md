@@ -4,6 +4,10 @@ This changelog is roughly based on [Keep a Changelog](http://keepachangelog.com/
 
 ## [unreleased] (Breaking 🐱 | Feat 🚀 | Fixed 🐞)
 
+### Fixed 🐞
+
+- Apply `disableDragging` property initially when `disable-dragging` attribute is set.
+
 ## [1.0.0] - 2026-01-12 ([full diff](https://github.com/shaman-apprentice/release-parrot/compare/v1.0.0-alpha.1...v1.0.0))
 
 ### Fixed 🐞
