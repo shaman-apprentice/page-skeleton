@@ -2,7 +2,7 @@
 
 A custom element web component providing slots for header, sidebar and content. Works with any framework (Angular, React, Vue, etc.) or vanilla JavaScript.
 
-![example image](docs/demo.excalidraw.png)
+![example image](https://github.com/shaman-apprentice/page-skeleton/blob/HEAD/lib/docs/demo.excalidraw.png)
 
 ## Installation
 
